@@ -1,8 +1,10 @@
+<p align="center"><img src="https://raw.githubusercontent.com/syntopica/brand/main/preview.png" width="100%" alt="Overview of the Syntopica brand kit: logos, icons and colors"></p>
+
 # Syntopica brand kit
 
-The Syntopica mark pairs converging lines in two separated halves, black on the left and terracotta on the right, with a lowercase serif name. This repository contains ready-to-use assets; no build step is needed.
+**Logos, app icons, favicons and colors for [Syntopica](https://github.com/syntopica), ready to use.** Download the file you need. There is no build step.
 
-Open [preview.html](preview.html) locally to browse the kit, or see [preview.png](preview.png) for an overview. [LEEME.md](LEEME.md) is the original Spanish version of the kit documentation.
+The mark pairs converging lines in two separated halves, black on the left and terracotta on the right, with a lowercase serif name. Clone the repository and open [preview.html](preview.html) in a browser to see every asset. [LEEME.md](LEEME.md) is the original Spanish version of this page.
 
 ## Choose an asset
 
@@ -34,3 +36,11 @@ The color and inverse logos are transparent. Preserve proportions and leave spac
 | Black (background) | `#0C0C0C` |
 
 Use [palette.css](palette.css) for CSS variables or [palette.json](palette.json) for color values. [assets.json](assets.json) lists graphic files, dimensions and SHA-256 hashes.
+
+## Contributing
+
+Follow the [contribution guide](https://github.com/syntopica/.github/blob/main/CONTRIBUTING.md). Open an issue if you need a format that the kit lacks.
+
+## License
+
+[MIT](LICENSE)
